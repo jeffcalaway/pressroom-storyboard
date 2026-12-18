@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3 — 2026-12-18
+
+- **Storyboard is listed as “Storyboard – User Story Recorder”,** so pointing at its toolbar icon says what it does. Your extensions page shows the new name too.
+
 ## 0.2.2 — 2026-12-18
 
 - **A new toolbar icon:** PressRoom's glowing open door on an indigo tile, so Storyboard is easy to spot among your extensions.

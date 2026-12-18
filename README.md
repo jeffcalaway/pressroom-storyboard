@@ -16,7 +16,7 @@ Storyboard isn't in the Chrome Web Store, so your browser needs you to add it yo
 
 ### 1. Download it
 
-[Download the latest release](https://github.com/jeffcalaway/pressroom-storyboard/releases/latest): click **Storyboard-0.2.2.zip** under Assets. Open the downloaded file. You get a folder called **Storyboard**.
+[Download the latest release](https://github.com/jeffcalaway/pressroom-storyboard/releases/latest): click **Storyboard-0.2.3.zip** under Assets. Open the downloaded file. You get a folder called **Storyboard**.
 
 ### 2. Move the folder to Applications
 
@@ -29,12 +29,12 @@ Drag the **Storyboard** folder into your **Applications** folder. Your browser r
 3. Click **Load unpacked**.
 4. In the window that opens, click **Applications** in the sidebar, select the **Storyboard** folder, and click **Select**.
 
-Storyboard for PressRoom now shows in the list. Leave Developer mode on: your browser turns Storyboard off if you switch it off.
+**Storyboard – User Story Recorder** now shows in the list. Leave Developer mode on: your browser turns Storyboard off if you switch it off.
 
 ### 4. Keep it in your toolbar
 
-- **Chrome:** click the puzzle-piece button at the right of the toolbar, then the pin next to **Storyboard for PressRoom**.
-- **Dia:** click the extensions button in the toolbar, then pin **Storyboard for PressRoom**.
+- **Chrome:** click the puzzle-piece button at the right of the toolbar, then the pin next to **Storyboard – User Story Recorder**.
+- **Dia:** click the extensions button in the toolbar, then pin **Storyboard – User Story Recorder**.
 
 Click Storyboard's icon to start. The panel opens beside the page.
 
