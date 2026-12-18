@@ -59,52 +59,60 @@ Download the new release and drag its **Storyboard** folder into Applications. W
 
 ## Tips for trickier checks
 
-Most checks are a click on **+**, or **Add Outcome** and a click on the page. Some take one more step. These are the ones people ask about most.
+Most checks are a **+** under a step, or **Add Outcome** and a click on the page. For the rest, find what you want to check below.
 
-### Pointing at something you can't click
+### Which outcome to choose
 
-Some elements can't be clicked while you set up a check: a slide that's off screen, a menu that's closed, the whole page. Under **Which element?**, open **Describe It Instead**, set **Find it by** to **CSS**, and type a selector for it.
+| To check that… | Choose |
+| --- | --- |
+| A slider moved to the next slide | **Has a Class**. [See the example](#example-a-slider-moves-to-the-next-slide). |
+| A tab switched | **Attribute Has a Value** on the tab: `aria-selected` is `true` |
+| A menu or FAQ opened | **Opens**, or **Appears** on what opened |
+| A menu changed the page's class | **Has a Class** on `body`. [See the example](#example-a-menu-that-changes-the-pages-class). |
+| A header sticks or shrinks as you scroll | **Has a Class**, such as `is-sticky`, or **Height** |
+| A link jumped down the page | **Scrolls Into View** on the section it leads to |
+| A filter changed the list | **Changes**, or **How Many There Are** |
+| …without reloading the page | **Page Doesn't Reload** |
+| The filter shows in the address | **Address Contains**, such as `?category=news` |
+| A form was sent | **Page Shows Text** with the thank-you message, or **A Page Opens** |
+| The form was cleared | **Field Is Empty** |
+| The form really reached the site | **A Request Is Sent** |
+| A popup showed by itself | **Appears After a While** |
+| A cookie choice is remembered | **A Cookie Is Set** |
+| Nothing is tracked before cookies are accepted | **A Request Isn't Sent** |
+| Something never shows | **Doesn't Exist**, or **Page Doesn't Show Text** |
+| Nothing breaks along the way | **Nothing Breaks** |
 
-To find a selector, right-click the element in your browser and choose **Inspect**. Its classes are after `class=` in the line that's highlighted. Pick names that describe it, like `.site-header` or `.faq-item`, over generated ones like `.css-1x2y3z`, which can change whenever the site is rebuilt. `body` means the whole page.
+### Choosing an element you can't click
 
-### A slider changes slides
+For a slide that's off screen, a closed menu, or the whole page:
 
-Most sliders mark the slide that's showing with a class. Record a click on the next arrow or a dot, then use **Has a Class** on the slide that should come next:
+1. Choose the outcome in **Add Outcome**.
+2. If the page is waiting for your click, click **Cancel** in the blue bar.
+3. Under **Which element?**, click **Describe It Instead**.
+4. Set **Find it by** to **CSS**, and type the element's selector.
 
-| Slider | Second slide | Class |
-| --- | --- | --- |
-| Slick | `.slick-slide[data-slick-index="1"]` | `slick-current` |
-| Swiper | `.swiper-slide:nth-child(2)` | `swiper-slide-active` |
+**Finding a selector:** right-click the page near the element and choose **Inspect**. Copy a class name from the highlighted line and put a dot in front: `site-header` becomes `.site-header`. `body` means the whole page. Skip names that look random, like `css-1x2y3z`: they can change whenever the site is rebuilt.
 
-Slides are numbered from 0 in Slick. To check it also left the first slide, add **Doesn't Have a Class** with the same class on the first slide. For a slider that moves by itself, set **When?** to **After a While**, a little longer than it waits between slides. To check what's on the new slide instead, use **Element Contains Text** on the current slide (`.slick-current`) with a word from its heading.
+### Example: a slider moves to the next slide
 
-### Tabs switch
+1. Record a click on the slider's next arrow.
+2. In **Add Outcome**, choose **Has a Class**.
+3. [Choose the second slide](#choosing-an-element-you-cant-click) with this CSS:
+   - Slick: `.slick-slide[data-slick-index="1"]`
+   - Swiper: `.swiper-slide:nth-child(2)`
+4. Type the class: `slick-current` for Slick, `swiper-slide-active` for Swiper.
+5. Click **Add Outcome**.
 
-Record a click on the second tab. Then either check the tab with **Attribute Has a Value**, `aria-selected` is `true`, or check that its panel **Appears** and the first tab's panel **Goes Away**.
+Slick counts slides from 0, so `1` is the second slide. For a slider that moves by itself, set **When?** to **After a While**, a little longer than it waits between slides.
 
-### A menu or FAQ opens
+### Example: a menu that changes the page's class
 
-**Opens** and **Closes** work when the button says it's open, which most menus and FAQs do. If they're not offered, use **Appears** on what opens. Some menus only add a class to the page: use **Has a Class** on `body` (see above), with the class the site adds, such as `menu-open`.
-
-### Something changes when you scroll
-
-A header that shrinks or sticks usually gets a class: use **Has a Class** on the header, such as `is-sticky`. Or check its size with **Height**. To check that a link jumps down the page, use **Scrolls Into View** on the section it should reach.
-
-### Filters and search
-
-After choosing a filter, check the list with **Changes**, and how many items there are with **How Many There Are**. **Page Doesn't Reload** checks that the list changed in place. If the filter shows in the address, add **Address Contains**, such as `?category=news`.
-
-### A form sends
-
-Check what a visitor would see: **Page Shows Text** with the thank-you message, or **A Page Opens** for a thank-you page. **Field Is Empty** checks the form was cleared. **A Request Is Sent** checks it really went to the site, not just that a message showed.
-
-### Popups and banners
-
-For a popup that shows by itself, use **Appears After a While**, with how many seconds the site waits. For a cookie banner, **A Cookie Is Set** checks that accepting remembers it. **A Request Isn't Sent** checks that tracking waits until then.
-
-### Something should never happen
-
-Search the library for “Doesn't”: **Doesn't Exist**, **Page Doesn't Show Text**, **Element Doesn't Say**, and more. **Nothing Breaks** checks for errors and failed requests the whole way through, not just after one step.
+1. Record opening the menu.
+2. In **Add Outcome**, choose **Has a Class**.
+3. [Choose the element](#choosing-an-element-you-cant-click) with the CSS `body`.
+4. Type the class the site adds when the menu opens, such as `menu-open`. With the menu open, **Inspect** shows it on the `<body>` line.
+5. Click **Add Outcome**.
 
 ## Run it in PressRoom
 
