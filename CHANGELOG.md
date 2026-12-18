@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 — 2026-12-17
+
+- **Looks and works like PressRoom's recorder.** The panel has PressRoom's steps, the outcomes under each with their **+**, and the time and how many actions you've recorded, with **Cancel**, **Pause** and **Stop**.
+- **Add Outcome opens PressRoom's library:** 80 outcomes in ten groups, with search. Each asks only what it needs (which element, what should be in it, when), and **What else should the test check?** adds more about the same element at once.
+- **Works in Dia,** as well as Chrome. The toolbar shows PressRoom's door, and the extensions page shows PressRoom's icon.
+- **Record starts right away,** without asking for the site first. Storyboard still records only the site you start on, and only while you're recording.
+
 ## 0.1.0 — 2026-12-17
 
 - **The first version, for Chrome.** Record what you do on a page, pick what should happen from what each step changed or with **Add Outcome**, and export a `.pressroom` test for PressRoom 2.12.0 or later.

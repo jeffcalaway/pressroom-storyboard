@@ -16,7 +16,7 @@ Storyboard isn't in the Chrome Web Store, so your browser needs you to add it yo
 
 ### 1. Download it
 
-[Download the latest release](https://github.com/jeffcalaway/pressroom-storyboard/releases/latest): click **Storyboard-0.1.0.zip** under Assets. Open the downloaded file. You get a folder called **Storyboard**.
+[Download the latest release](https://github.com/jeffcalaway/pressroom-storyboard/releases/latest): click **Storyboard-0.2.0.zip** under Assets. Open the downloaded file. You get a folder called **Storyboard**.
 
 ### 2. Move the folder to Applications
 
@@ -52,9 +52,9 @@ Download the new release and drag its **Storyboard** folder into Applications. W
 
 1. Go to the page where the story starts, and click Storyboard in the toolbar. A panel opens beside the page.
 2. Click **Record**. The page reloads, and recording starts.
-3. Use the page as a visitor would. Each thing you do appears in the panel as a step. Click **×** to take a step back.
+3. Use the page as a visitor would. Each thing you do appears in the panel as a step. Click **×** to take a step back, or **Pause** to use the page without recording.
 4. Under each step, Storyboard lists what it changed on the page: a menu that opened, a message that appeared, a new page. Click **+** next to anything that should happen every time.
-5. To check something the list doesn't show, click **Add Outcome**, then click it on the page.
+5. To check something the list doesn't show, click **Add Outcome** and choose from the library, or search it. Most outcomes then ask you to click the element on the page.
 6. Click **Stop**, give the story a name, and click **Export**. Your browser saves a `.pressroom` file.
 
 ## Run it in PressRoom
