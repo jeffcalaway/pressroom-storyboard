@@ -57,6 +57,55 @@ Download the new release and drag its **Storyboard** folder into Applications. W
 5. To check something the list doesn't show, click **Add Outcome** and choose from the library, or search it. Most outcomes then ask you to click the element on the page.
 6. Click **Stop**, give the story a name, and click **Export**. Your browser saves a `.pressroom` file.
 
+## Tips for trickier checks
+
+Most checks are a click on **+**, or **Add Outcome** and a click on the page. Some take one more step. These are the ones people ask about most.
+
+### Pointing at something you can't click
+
+Some elements can't be clicked while you set up a check: a slide that's off screen, a menu that's closed, the whole page. Under **Which element?**, open **Describe It Instead**, set **Find it by** to **CSS**, and type a selector for it.
+
+To find a selector, right-click the element in your browser and choose **Inspect**. Its classes are after `class=` in the line that's highlighted. Pick names that describe it, like `.site-header` or `.faq-item`, over generated ones like `.css-1x2y3z`, which can change whenever the site is rebuilt. `body` means the whole page.
+
+### A slider changes slides
+
+Most sliders mark the slide that's showing with a class. Record a click on the next arrow or a dot, then use **Has a Class** on the slide that should come next:
+
+| Slider | Second slide | Class |
+| --- | --- | --- |
+| Slick | `.slick-slide[data-slick-index="1"]` | `slick-current` |
+| Swiper | `.swiper-slide:nth-child(2)` | `swiper-slide-active` |
+
+Slides are numbered from 0 in Slick. To check it also left the first slide, add **Doesn't Have a Class** with the same class on the first slide. For a slider that moves by itself, set **When?** to **After a While**, a little longer than it waits between slides. To check what's on the new slide instead, use **Element Contains Text** on the current slide (`.slick-current`) with a word from its heading.
+
+### Tabs switch
+
+Record a click on the second tab. Then either check the tab with **Attribute Has a Value**, `aria-selected` is `true`, or check that its panel **Appears** and the first tab's panel **Goes Away**.
+
+### A menu or FAQ opens
+
+**Opens** and **Closes** work when the button says it's open, which most menus and FAQs do. If they're not offered, use **Appears** on what opens. Some menus only add a class to the page: use **Has a Class** on `body` (see above), with the class the site adds, such as `menu-open`.
+
+### Something changes when you scroll
+
+A header that shrinks or sticks usually gets a class: use **Has a Class** on the header, such as `is-sticky`. Or check its size with **Height**. To check that a link jumps down the page, use **Scrolls Into View** on the section it should reach.
+
+### Filters and search
+
+After choosing a filter, check the list with **Changes**, and how many items there are with **How Many There Are**. **Page Doesn't Reload** checks that the list changed in place. If the filter shows in the address, add **Address Contains**, such as `?category=news`.
+
+### A form sends
+
+Check what a visitor would see: **Page Shows Text** with the thank-you message, or **A Page Opens** for a thank-you page. **Field Is Empty** checks the form was cleared. **A Request Is Sent** checks it really went to the site, not just that a message showed.
+
+### Popups and banners
+
+For a popup that shows by itself, use **Appears After a While**, with how many seconds the site waits. For a cookie banner, **A Cookie Is Set** checks that accepting remembers it. **A Request Isn't Sent** checks that tracking waits until then.
+
+### Something should never happen
+
+Search the library for “Doesn't”: **Doesn't Exist**, **Page Doesn't Show Text**, **Element Doesn't Say**, and more. **Nothing Breaks** checks for errors and failed requests the whole way through, not just after one step.
+
 ## Run it in PressRoom
 
 In PressRoom 2.12.0 or later, add a **Test Interactions** step to a workflow and click **Import** in its settings. PressRoom plays the story in a browser of its own and checks each outcome. See [PressRoom's guide](https://github.com/jeffcalaway/pressroom#workflows).
