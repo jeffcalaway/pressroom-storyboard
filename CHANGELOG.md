@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 — 2026-12-18
+
+- **A new toolbar icon:** PressRoom's glowing open door on an indigo tile, so Storyboard is easy to spot among your extensions.
+
 ## 0.2.1 — 2026-12-17
 
 - **“Describe It Instead”** replaces “How It's Found” under **Which element?**. Open it to say exactly which element, by CSS selector, role, label, placeholder, text, or attribute, instead of clicking it on the page.
