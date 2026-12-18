@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-17
+
+- **“Describe It Instead”** replaces “How It's Found” under **Which element?**. Open it to say exactly which element, by CSS selector, role, label, placeholder, text, or attribute, instead of clicking it on the page.
+
 ## 0.2.0 — 2026-12-17
 
 - **Looks and works like PressRoom's recorder.** The panel has PressRoom's steps, the outcomes under each with their **+**, and the time and how many actions you've recorded, with **Cancel**, **Pause** and **Stop**.

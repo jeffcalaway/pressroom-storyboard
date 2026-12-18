@@ -16,7 +16,7 @@ Storyboard isn't in the Chrome Web Store, so your browser needs you to add it yo
 
 ### 1. Download it
 
-[Download the latest release](https://github.com/jeffcalaway/pressroom-storyboard/releases/latest): click **Storyboard-0.2.0.zip** under Assets. Open the downloaded file. You get a folder called **Storyboard**.
+[Download the latest release](https://github.com/jeffcalaway/pressroom-storyboard/releases/latest): click **Storyboard-0.2.1.zip** under Assets. Open the downloaded file. You get a folder called **Storyboard**.
 
 ### 2. Move the folder to Applications
 
